@@ -1,0 +1,89 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:visitor_name",
+ "creation": "2025-04-24 11:20:09.358151",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "visitor_name",
+  "contact_number",
+  "visit_purpose",
+  "column_break_mxnb",
+  "visit_date",
+  "in_time",
+  "out_time"
+ ],
+ "fields": [
+  {
+   "fieldname": "visitor_name",
+   "fieldtype": "Link",
+   "label": "Visitor Name",
+   "options": "Visitor",
+   "unique": 1
+  },
+  {
+   "fetch_from": "visitor_name.contact_number",
+   "fetch_if_empty": 1,
+   "fieldname": "contact_number",
+   "fieldtype": "Phone",
+   "in_list_view": 1,
+   "label": "Contact Number"
+  },
+  {
+   "fetch_from": "visitor_name.visit_purpose",
+   "fieldname": "visit_purpose",
+   "fieldtype": "Select",
+   "label": "Visit Purpose",
+   "options": "\nMeeting\nDelivery\nInterview\nOther"
+  },
+  {
+   "fieldname": "column_break_mxnb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "visitor_name.visit_date",
+   "fieldname": "visit_date",
+   "fieldtype": "Date",
+   "label": "Visit Date\t"
+  },
+  {
+   "fetch_from": "visitor_name.in_time",
+   "fieldname": "in_time",
+   "fieldtype": "Time",
+   "label": "In Time\t"
+  },
+  {
+   "fetch_from": "visitor_name.out_time",
+   "fieldname": "out_time",
+   "fieldtype": "Time",
+   "label": "Out Time\t"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-11-17 20:11:26.127812",
+ "modified_by": "Administrator",
+ "module": "Swastik",
+ "name": "Visitor Admin",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

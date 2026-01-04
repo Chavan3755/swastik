@@ -1,0 +1,7 @@
+## Swastik
+
+App
+
+#### License
+
+mit
